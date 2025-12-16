@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Homepage</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    background: #000;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;   
+    z-index: 10;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(6px);
+}
+
+header img.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1.centered-title {
+    margin: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(1.5rem, 3vw, 2.5rem); /* RESPONSIVE */
+    color: white;
+    text-shadow: 0 0 10px black;
+    white-space: nowrap;
+}
+
+.logout-btn {
+    margin-left: auto;
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(to right, #ff4d4d, #ff7a7a);
+    box-shadow: 0 0 10px black;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.logout-btn:hover {
+    transform: scale(1.08);
+    background: linear-gradient(to right, #ff1f1f, #ff5757);
+}
+
+.hero {
+    width: 100%;
+    padding-top: 200px;
+    padding-bottom: 120px;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px black;
+}
+
+.hero h2 {
+    margin-top: -20px;
+    font-size: 50px;
+    font-style: italic;
+    color: #f9f9f9;
+    text-shadow: 0 0 50px #000;
+    font-weight: 800;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.menu-box {
+    width: 300px;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    text-align: center;
+    color: rgb(12, 0, 139);
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px black;
+    transition: 0.3s;
+
+    opacity: 0;
+    transform: translateY(40px);
+    animation: menuFadeUp 0.8s ease forwards;
+}
+
+.menu-box:nth-child(1) { animation-delay: 0.2s; }
+.menu-box:nth-child(2) { animation-delay: 0.4s; }
+.menu-box:nth-child(3) { animation-delay: 0.6s; }
+.menu-box:nth-child(4) { animation-delay: 0.8s; }
+
+.menu-box:hover {
+    transform: translateY(-5px);
+    background: rgba(71, 0, 194, 0.25);
+}
+
+.bottom-box {
+    margin: 60px auto;
+    width: 80%;
+    padding: 30px;
+    font-size: 28px;
+    color: rgb(18, 0, 138);
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 0 20px black;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    font-weight: bold;
+
+    opacity: 0;
+    transform: scale(0.9);
+    animation: bottomPop 0.8s ease forwards;
+    animation-delay: 1s;
+}
+
+.bottom-box:hover {
+    background: rgba(71, 0, 194, 0.25);
+}
+
+@keyframes menuFadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bottomPop {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+footer {
+    margin-top: 60px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<img src="stitch.jpg" alt="Background Image"
+style="position: fixed; top: 0; left:0; width: 100%; height: 100%; 
+z-index: -1; object-fit: cover;">
+
+<header>
+    <img src="ics.jpg" class="logo">
+    <h1 class="centered-title">WELCOME TO MY HOMEPAGE</h1>
+    <button class="logout-btn" onclick="window.location.href='index.html'">
+        LOG OUT
+    </button>
+</header>
+
+<div class="hero">
+    <h1>UNA ANG GINOO</h1>
+    <h2>LUX MUNDI || LIGHT OF THE WORLD</h2>
+</div>
+
+<div class="menu-container">
+    <div class="menu-box" onclick="window.location.href='3rdPage.html'">
+        PERSONAL REFLECTION
+    </div>
+
+    <div class="menu-box" onclick="window.location.href='5thPage.html'">
+        INSPIRATIONAL PORTFOLIO
+    </div>
+
+    <div class="menu-box" onclick="window.location.href='4thPage.html'">
+        COMMUNITY SERVICE & ADVOCACY
+    </div>
+
+    <div class="menu-box" onclick="window.location.href='6thPage.html'">
+        EDUCATIONAL & INFORMATIONAL
+    </div>
+</div>
+
+<div class="bottom-box" onclick="window.location.href='7thPage.html'">
+    FAITH & TECHNOLOGY INTEGRATION
+</div>
+
+<footer>
+    &copy; By: HANNAH S. PARTOSA || BSCS - 1ST YEAR || SEC 33
+</footer>
+
+</body>
+</html>

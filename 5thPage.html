@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Acts of Light</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url('stch.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffe9a6;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+    position: relative;
+}
+header img.logo {
+    position: absolute;
+    left: 40px;
+    top: 20px;
+    height: 80px;
+    width: auto;
+    border-radius: 55%;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #ffe9a6;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 233, 166, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(255, 233, 166, 0.6);
+}
+.card h3 {
+    margin-bottom: 10px;
+    color: #ffe9a6; /* Gold color */
+}
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.cta {
+    text-align: center;
+    margin-top: 30px;
+}
+.cta a {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #ffe9a6;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.cta a:hover {
+    background: #ffd782;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="ics.jpg" class="logo">
+    Light of The World Portfolio
+</header>
+
+<div class="container">
+
+    <div class="section-title">My Work</div>
+    <div class="grid">
+        <div class="card">
+            <h3>Community Outreach</h3>
+            <p>Assisting local families through donation drives, educational workshops, and support programs to empower the underserved.</p>
+        </div>
+        <div class="card">
+            <h3>Environmental Projects</h3>
+            <p>Leading tree-planting events, recycling campaigns, and clean-up drives to preserve and protect our natural surroundings.</p>
+        </div>
+        <div class="card">
+            <h3>Youth Support</h3>
+            <p>Providing mentorship, skill-building workshops, and guidance to help young people develop confidence and leadership abilities.</p>
+        </div>
+    </div>
+
+    <!-- My Goals -->
+    <div class="section-title">My Goals</div>
+    <div class="grid">
+        <div class="card">
+            <h3>Promote Compassion</h3>
+            <p>Encourage acts of kindness and generosity, inspiring others to make positive contributions in their communities.</p>
+        </div>
+        <div class="card">
+            <h3>Protect the Environment</h3>
+            <p>Continue advocating for sustainable practices and raising awareness about environmental responsibility.</p>
+        </div>
+        <div class="card">
+            <h3>Support Education</h3>
+            <p>Work towards making learning resources accessible for all, ensuring that education becomes a bridge to opportunity.</p>
+        </div>
+    </div>
+
+    <div class="section-title">My Guiding Values</div>
+    <div class="grid">
+        <div class="card">
+            <h3>Faith</h3>
+            <p>Trusting in a higher purpose to guide actions, decisions, and efforts to make a positive difference in the world.</p>
+        </div>
+        <div class="card">
+            <h3>Integrity</h3>
+            <p>Maintaining honesty, fairness, and accountability in every initiative and interaction.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Citizenship</h3>
+            <p>Promoting responsible online behavior, respect for others, and mindful use of technology to spread good values.</p>
+        </div>
+    </div>
+
+    <div class="cta">
+        <a href="2ndPage.html">Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>
